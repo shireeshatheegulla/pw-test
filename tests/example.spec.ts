@@ -10,5 +10,5 @@ test('home to installation flow', async ({ page }) => {
   await expect(page).toHaveTitle(/Playwright/);
 
   await home.clickGetStarted();
-  await expect(installation.heading).toBeHidden();
+  await expect(installation.heading).toBeVisible();
 });
